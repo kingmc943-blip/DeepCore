@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "DeepCore Menus",
+    "description": "Custom chest + elevator menus for SkyGen.",
+    "uuid": "3e79a662-07da-46af-8123-7fc51ee72c28",
+    "version": [
+      2,
+      5,
+      2
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      60
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "66e6aa72-9743-49bd-a1b4-b3f8e518772e",
+      "version": [
+        2,
+        5,
+        2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "DeepCore",
+    "description": "DeepCore mining economy with daily contracts, rare treasures, achievements, NPC shops, upgrades and leaderboards.",
+    "uuid": "71621ae5-851a-4917-877d-c0d27181f118",
+    "version": [
+      2,
+      6,
+      1
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      100
+    ]
+  },
+  "modules": [
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "23c30ebf-2753-402b-8077-99af40388a84",
+      "version": [
+        2,
+        6,
+        1
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "3e79a662-07da-46af-8123-7fc51ee72c28",
+      "version": [
+        2,
+        5,
+        2
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.0.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    }
+  ]
+}
